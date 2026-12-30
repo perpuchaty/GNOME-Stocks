@@ -253,6 +253,8 @@ export class StockAPI {
             'XTZ': 'https://assets.coingecko.com/coins/images/976/large/Tezos-logo.png',
             'XMR-USD': 'https://assets.coingecko.com/coins/images/69/large/monero_logo.png',
             'XMR': 'https://assets.coingecko.com/coins/images/69/large/monero_logo.png',
+            'XNO-USD': 'https://assets.coingecko.com/coins/images/756/large/nano.png',
+            'XNO': 'https://assets.coingecko.com/coins/images/756/large/nano.png',
             'PEPE-USD': 'https://assets.coingecko.com/coins/images/29850/large/pepe-token.jpeg',
             'PEPE': 'https://assets.coingecko.com/coins/images/29850/large/pepe-token.jpeg',
             'ARB-USD': 'https://assets.coingecko.com/coins/images/16547/large/photo_2023-03-29_21.47.00.jpeg',
